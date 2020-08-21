@@ -1,6 +1,7 @@
 ## 1. Tell me about yourself?
 First of all, thank you for inviting me to the interview today.
-I am a Software Engineer with almost 6 years of professional experience at innovative companies where I have developed variety of Enterprise Web Based Application in Agile environment. I have been using using **Java**, **JavaEE** for many years with open-source technologies such as **Spring**, **Hibernate** to develop RESTfull web services, and Oracle database.
+
+I am a Software Engineer with almost 6 years of professional experience at innovative companies where I have developed variety of Enterprise Applications in Agile environment. I have been using using **Java**, **JavaEE**, **Oracle** for many years with open-source technologies such as **Spring**, **Hibernate** to develop RESTfull web services.
 
 
 
