@@ -25,3 +25,6 @@ We all dug in worked extra hours with a positive attitude and determinated appro
 
 ## 5. Why you want to leave your current job?
 It's been a great experience with my current job, but the growth is limited. I am interested in new challenge with more responsibility, and professional growth. Especially, this position seemed like an excellent match for my skills and experience.
+
+## 6. What is your salary expectation?
+Do you have a range? I would request $140K.
