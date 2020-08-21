@@ -15,3 +15,10 @@ Finally, because you are innovative and the leader within many industries, I kno
 Most notably, I am excellent at focusing on delivery. I am a hard-worker, work effectively as a team, work under pressure, be analytical when required and I am also very loyal and trustworthy.
 
 If you hire me for this role at YOUR COMPANY, I feel confident you will be really happy with my performance and commitment to the company.
+
+## 4. Tell me about one of your greatest achievements?
+I would say one of my greatest achievements would have to be when I was working on my previous team-based project.
+
+As a team, we were required to complete a difficult and challenging task with new technology within a short timeframe. The problem we faced, was that the client continually changed the goad posts and requested numerous alternations to the project specification. These changes meant we had to work around the clock to not only make the project work, but also get it finished on time.
+
+We all dug in worked extra hours with a positive attitude and determinated approach to our tasks. Once we had all individually finished our specific jobs, we then helped those within the team who needed the extra support. Then end result was, we managed to get the project done on time and to a very high standard.
