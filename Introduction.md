@@ -6,3 +6,6 @@ I am a Software Engineer with almost 6 years of professional experience at innov
 I have a hard-working nature and can be relied upon to complete challenging tasks and targets that are set by my Team Leader.
 In a team environment, I like to think I am supportive of others.
 
+## 2. Why do you want to work here?
+I want to work for YOU because, not only you are one of the most advanced and successful companies, but I believe the skills and experience I have gained over the years will mean I cannot excel in the role, but also continually learn and advance.
+
