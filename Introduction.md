@@ -10,3 +10,8 @@ In a team environment, I like to think I am supportive of others.
 I want to work for YOU because, not only you are one of the most advanced and successful companies, but I believe the skills and experience I have gained over the years will mean I cannot excel in the role, but also continually learn and advance.
 
 Finally, because you are innovative and the leader within many industries, I know the job will be exciting and no two days will be the same.
+
+## 3. What skills, qualities and attributes do you have that will be match for this role?
+Most notably, I am excellent at focusing on delivery. I am a hard-worker, work effectively as a team, work under pressure, be analytical when required and I am also very loyal and trustworthy.
+
+If you hire me for this role at YOUR COMPANY, I feel confident you will be really happy with my performance and commitment to the company.
