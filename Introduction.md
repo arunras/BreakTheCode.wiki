@@ -9,3 +9,4 @@ In a team environment, I like to think I am supportive of others.
 ## 2. Why do you want to work here?
 I want to work for YOU because, not only you are one of the most advanced and successful companies, but I believe the skills and experience I have gained over the years will mean I cannot excel in the role, but also continually learn and advance.
 
+Finally, because you are innovative and the leader within many industries, I know the job will be exciting and no two days will be the same.
