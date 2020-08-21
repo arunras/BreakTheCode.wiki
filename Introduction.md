@@ -28,3 +28,8 @@ It's been a great experience with my current job, but the growth is limited. I a
 
 ## 6. What is your salary expectation?
 Do you have a range? I would request $140K - $150K.
+
+## 7. What makes you unique?
+As my resume stated, I have almost 6 years of experience in Enterprise Applications development using Java Technologies.
+What isn't stated is that I am a goal setter and hard-worker, once I set myself a target at work, I don't stop until I have achieved it.
+If you hire me for this role at YOUR COMPANY, I feel confident you will really happy with my performance and commitment to the company.
