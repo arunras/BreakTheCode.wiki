@@ -6,7 +6,7 @@ This **groups** identical elements together, allowing you to identify a **duplic
 > * **Vertical (Depth):** It is okay to use duplicate values if they are at different levels of the recursion (e.g., picking the first `2`, then moving deeper to pick the second `2` to make `[2, 2]`).
 > * **Horizontal (Breadth):** It is **NOT** okay to start two different branches at the same level using the same value.
 
-### Comparison Table: Duplicate Handling
+**Comparison Table: Duplicate Handling**
 
 | Problem Type | Core Check | Context |
 |:---|:---|:---|
