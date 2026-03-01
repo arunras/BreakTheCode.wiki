@@ -1,4 +1,4 @@
-## Sort and Skip
+## 1. Sort and Skip
 To **deduplicate** efficiently, you must first **sort** the input `array`.  
 This **groups** identical elements together, allowing you to identify a **duplicate** by looking at the _previous_ element.
 
