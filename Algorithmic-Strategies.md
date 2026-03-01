@@ -25,3 +25,26 @@ if (i > start && nums[i] == nums[i-1]) // Duplicate Handling
 ```Java
 if (i > 0 && nums[i] == nums[i-1] && !used[i-1]) // Duplicate Handling
 ```
+
+## 2. The "Pruning" Optimization
+There is a clever way to make this Java code much faster.
+
+In the loop for `(int i = start; i <= n; i++)`, sometimes we keep searching even when there aren't enough numbers left in the array to reach $k$.
+
+**Example:** If $k=5$ and our current path has $1$ element, but there are only $2$ numbers left in the range, we can't possibly reach $5$. Why keep going?
+
+**The Optimization:** Change the loop condition to:
+
+```Java
+for (int i = start; i <= n - (k - currentPath.size()) + 1; i++)
+``` 
+
+Why the `+1` at the end?
+The `+1` is there because the range is **inclusive**.
+
+If `n=5`, and you need exactly `1` more number (`k - \text{path.size} = 1`), the math becomes `5 - 1 + 1 = 5`. This correctly allows you to pick the number $5$ as your last element.
+
+Without the `+1`, the loop would stop at `4` and you’d miss the number `5`.
+
+
+This math calculates exactly how many numbers we need to finish the combination. If the remaining numbers in the range aren't enough, the loop stops early. This is a classic example of Pruning the search tree to save time.
