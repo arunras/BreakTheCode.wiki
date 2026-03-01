@@ -1,4 +1,4 @@
-## 1. Sort and Skip (Deduplication)
+## 1. Sort and Skip (Dedup)
 
 **Deduplication** refers to the techniques used to avoid generating the same result multiple times when the input contains duplicate elements (like `[1, 2, 2]`).   
 If you don't deduplicate, a problem like "Find all subsets" would treat the first `2` and the second `2` as unique, giving you `[1, 2]` twice.
