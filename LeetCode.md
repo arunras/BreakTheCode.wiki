@@ -28,4 +28,9 @@ If you reach a row `i` and cannot find any row at or below it that has at least 
 
 **Key Takeaway:** You aren't really sorting the whole grid; you are sequentially satisfying the strictest requirements (top rows) by grabbing the nearest "good" row from the remaining pool.
 
+**Implementation**
+```Java
+test
+```
+
 
