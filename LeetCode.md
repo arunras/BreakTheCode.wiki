@@ -30,7 +30,60 @@ If you reach a row `i` and cannot find any row at or below it that has at least 
 
 **Implementation**
 ```Java
-test
+
+class Solution {
+  public int minSwaps(int[][] grid) {
+    int n = grid.length;
+    int[] trailingZeros = new int[n];
+
+    // 1. Preprocess: Count trailing zeros for each row
+    for (int i = 0; i < n; i++) {
+      int count = 0;
+      for (int j = n - 1; j >= 0; j--) {
+        if (grid[i][j] == 0) {
+          count++;
+        } else {
+          break;
+        }
+      }
+      trailingZeros[i] = count;
+    }    
+
+    int totalSwaps = 0;
+
+    // Greedy Matching: For each target position i...
+    for (int i = 0; i < n; i++) {
+      // Row i need at least (n - 1 - i) tailing zeros
+      int required = n - 1 - i;
+      int foundIndex = -1;
+
+      // Find the first row at or below i that satifies the requirement
+      for (int j = i; j < n; j ++) {
+        if (trailingZeros[j] >= required) {
+          foundIndex = j;
+          break;
+        }
+      }
+
+      // If no suitable row is found, it's impossible
+      if (foundIndex == -1) return -1;
+
+      // 3. Bubble up the found row to position i
+      // The number of swaps is the distance (foundIndex - 1)
+      totalSwaps += (foundIndex - i);
+
+      // Shift the trailingZeros array to refect the new row order
+      for (int k = foundIndex; k > i; k--) {
+        int temp = trailingZeros[k];
+        trailingZeros[k] = trailingZeros[k - 1];
+        trailingZeros[k - 1] = temp;
+      }
+    }
+
+    return totalSwaps;
+  }
+}
+
 ```
 
 
