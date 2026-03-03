@@ -51,8 +51,8 @@ This math calculates exactly how many numbers we need to finish the combination.
 
 ## 3. Graph: Map of Adjacency List
 The edges in the graph are represented as a **2D** array edges, where each `edges[i] = [ui, vi]` denotes a **bi-directional** edge between vertex `ui` and vertex `ui`.    
-Map each vertex to its neighbors : vertex -> list of vertices
-
+Map each vertex to its neighbors : vertex -> list of vertices    
+Example Input: `edges = [[0,1],[0,2],[3,5],[5,4],[4,3]]`       
 **Bi-Directional graph (undirected)**
 ```Java
 Map<T, List<T>> graph = new HashMap<>();
