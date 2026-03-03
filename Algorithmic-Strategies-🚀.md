@@ -48,3 +48,17 @@ Without the `+1`, the loop would stop at `4` and you’d miss the number `5`.
 
 
 This math calculates exactly how many numbers we need to finish the combination. If the remaining numbers in the range aren't enough, the loop stops early. This is a classic example of Pruning the search tree to save time.
+
+## Graph: Map of Adjacency List
+The edges in the graph are represented as a **2D** array edges, where each `edges[i] = [ui, vi]` denotes a **bi-directional** edge between vertex `ui` and vertex `ui`.    
+Map each vertex to its neighbors : vertex -> list of vertices
+
+**Bi-Directional graph (undirected)**
+```Java
+Map<T, List<T>> graph = new HashMap<>();
+for (T[] edge : edges) {
+  graph.computeIfAbsent(edge[0], k -> new ArrayList<>()).add(edge[1]);
+  graph.computeIfAbsent(edge[1], k -> new ArrayList<>()).add(edge[0]);
+}
+
+```
