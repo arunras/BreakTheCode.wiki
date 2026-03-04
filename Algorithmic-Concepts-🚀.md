@@ -1,4 +1,4 @@
-## 1. Multi-source BFS
+## 1. Multi-source BFS (Layer-by-Layer)
 **Multi-source BFS** finds the shortest path from multiple starting nodes **simultaneously** in an unweighted graph or grid, rather than running BFS for each source **individually**. By initializing the queue with **all source** nodes at distance `0`, it efficiently computes distances to the nearest source in `O(V + E)` time.
 
 **Key Concepts**    
