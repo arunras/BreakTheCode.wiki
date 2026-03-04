@@ -16,8 +16,8 @@ grid[i][j] = '0'; # Sinking the land
 * [463. Island Perimeter](https://leetcode.com/problems/island-perimeter/)
 
 
-## 2. Multi-source BFS (Layer-by-Layer)
-**Multi-source BFS** finds the shortest path from multiple starting nodes **simultaneously** in an unweighted graph or grid, rather than running BFS for each source **individually**. By initializing the queue with **all source** nodes at distance `0`, it efficiently computes distances to the nearest source in `O(V + E)` time.
+## 2. Multi-source BFS
+**Multi-source BFS (Layer-by-Layer)** finds the shortest path from multiple starting nodes **simultaneously** in an unweighted graph or grid, rather than running BFS for each source **individually**. By initializing the queue with **all source** nodes at distance `0`, it efficiently computes distances to the nearest source in `O(V + E)` time.
 
 **Key Concepts**    
 * **Initial Queue State:** Instead of a single source, all starting nodes are added to the queue at distance 0.
