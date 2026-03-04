@@ -1,4 +1,22 @@
-## 1. Multi-source BFS (Layer-by-Layer)
+## 1. Sink the Island
+The **Sink the Island** concept is a graph traversal technique used to identify and count connected components (islands of '1's) in a binary grid by recursively changing all connected land cells to water ('0'). It uses DFS or BFS to traverse an island, marking it "sunk" to prevent re-counting.
+
+**Core Concepts**
+* **Grid Representation:** A 2D grid contains '1's (land) and '0's (water). An island is a group of '1's connected 4-directionally (up, down, left, right).
+* **The "Sink" Action:** Upon finding an unvisited '1', a recursive function (DFS) is initiated. This function changes the current '1' to '0' and explores all adjacent '1's, setting them to '0' as well.
+* **Counting Islands:** Each time the main loop initiates a sink operation, it indicates a new, distinct island has been found, allowing the total island count to be incremented.
+* **Alternatives to Sinking:** Instead of modifying the original grid, a visited set or a copy of the grid can be used to track visited cells, though this uses more space. 
+
+```Java
+grid[i][j] = '0'; # Sinking the land
+```
+**Applications**
+* [200. Number of Islands](https://leetcode.com/problems/number-of-islands/)
+* [695. Max Area of Island](https://leetcode.com/problems/max-area-of-island/)
+* [463. Island Perimeter](https://leetcode.com/problems/island-perimeter/)
+
+
+## 2. Multi-source BFS (Layer-by-Layer)
 **Multi-source BFS** finds the shortest path from multiple starting nodes **simultaneously** in an unweighted graph or grid, rather than running BFS for each source **individually**. By initializing the queue with **all source** nodes at distance `0`, it efficiently computes distances to the nearest source in `O(V + E)` time.
 
 **Key Concepts**    
