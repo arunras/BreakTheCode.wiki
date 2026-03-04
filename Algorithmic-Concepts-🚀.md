@@ -19,3 +19,8 @@ for (int r = 0; r < R; r++) {
   }
 }
 ```
+**Common Use Cases**     
+* [1020. Number of Enclaves](https://leetcode.com/problems/number-of-enclaves/)
+* [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/)
+* [542. 01 Matrix](https://leetcode.com/problems/01-matrix/)
+* [1765. Map of Highest Peak](https://leetcode.com/problems/map-of-highest-peak/)
