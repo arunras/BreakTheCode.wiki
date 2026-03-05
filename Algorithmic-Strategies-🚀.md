@@ -64,8 +64,8 @@ for (T[] edge : edges) {
 ```
 
 
-## 4. Boundary-First Search (Sink them all: elimination)
-Instead of counting every island, we use a "top-down" elimination strategy:    
+## 4. Boundary-First Search
+Instead of counting every island, we use a "top-down" elimination strategy (Sink them all: elimination):    
 1. **Identify Boundary Land:** Any land cell on the edges (`first row`, `last row`, `first column`, `last column`) is clearly **NOT** an enclave.
 2. **Flood Fill from Edges:** Perform a **DFS** or **BFS** starting from every boundary land cell. Mark all reachable land cells as **"visited"** (or turn them into `0` or **sink the all**). These are the cells that can reach the edge.
 3. **Count the Survivors:** Iterate through the entire grid one last time. Any `1` still remaining must be an **enclave** because it wasn't reachable from any **boundary**.
