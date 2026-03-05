@@ -69,3 +69,15 @@ Instead of counting every island, we use a "top-down" elimination strategy:
 1. **Identify Boundary Land:** Any land cell on the edges (`first row`, `last row`, `first column`, `last column`) is clearly **NOT** an enclave.
 2. **Flood Fill from Edges:** Perform a **DFS** or **BFS** starting from every boundary land cell. Mark all reachable land cells as **"visited"** (or turn them into `0` or **sink the all**). These are the cells that can reach the edge.
 3. **Count the Survivors:** Iterate through the entire grid one last time. Any `1` still remaining must be an **enclave** because it wasn't reachable from any **boundary**.
+
+## 5. Bidirectional BFS
+**Bidirectional BFS** is an optimization that can drastically reduce the search space of a shortest-path problem. Instead of running a single BFS from the start node, you run two simultaneous searches: one from the `source` and one from the `target`.
+
+The search terminates the moment the two "frontiers" (the sets of visited nodes) meet.
+
+The Power of the **"Meeting in the Middle"**       
+Imagine a search with a shortest path of distance $d$.
+* **Standard BFS:** Explores a search space proportional to $b^d$ (where $b$ is the branching factor).
+* **Bidirectional BFS:** Each search only goes to a distance of $d/2$. The search space becomes $2 \times b^{d/2}$.
+
+In a graph where each node has 8 neighbors (like our Knight), if the path length is 6, standard BFS might explore $8^6 \approx 262,000$ nodes. Bidirectional BFS only explores $2 \times 8^3 \approx 1,024$ nodes.
