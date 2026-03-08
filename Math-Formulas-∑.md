@@ -1,6 +1,6 @@
 ## 1. Mid of Binary Search
 ```Java
-int mid = (left + right / 2);        // This can lead to Integer overflow for bing number
+int mid = (left + right) / 2;        // This can lead to Integer overflow for bing number
 int mid = left + (right - left) / 2; // Avoid Integer overflow
 ```
 
