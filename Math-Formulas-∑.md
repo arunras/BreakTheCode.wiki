@@ -1,4 +1,10 @@
-## Ceiling division
+## 1. Mid of Binary Search
+```Java
+int mid = (left + right / 2);        // This can lead to Integer overflow for bing number
+int mid = left + (right - left) / 2; // Avoid Integer overflow
+```
+
+## 2. Ceiling division
 ```Java
 long c = (long) Math.ceil((double) a / b); // Option A: Double (Slower)
 long c = (a + b - 1) / b;                  // Option B: Integer math (Faster)
