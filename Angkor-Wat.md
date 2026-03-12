@@ -1,0 +1,8 @@
+Applying the "sacrifice of building Angkor Wat"—a principle of immense, disciplined effort, architectural symmetry, and long-term vision—to LeetCode means prioritizing deep, foundational understanding over rapid problem-solving. It requires meticulous, structured practice (like mastering data structures) to achieve "architectural integrity" in your code, rather than just passing tests.     
+
+**Applying Principles to LeetCode:**       
+* **Structured Foundations (The Foundation):** Just as Angkor Wat relies on precise, foundational engineering, focus on mastering fundamental data structures (arrays, trees, graphs) rather than blindly solving hundreds of questions.
+* **Architectural Integrity (The Structure):** Strive for clean, scalable, and optimized code that mirrors the balanced design of the temple, focusing on time and space complexity `(O(log n) vs O(n))`.
+* **Disciplined Repetition (The Sacrifice):** Dedicate time to deeply understand, not just solve, problems. This involves revisiting difficult problems multiple times, similar to the enduring labor of construction.
+* **Symmetry and Pattern Recognition (The Design):** Identify common algorithmic patterns (like monotonic stacks for "Buildings with an Ocean View") to build a cohesive mental library, rather than memorizing solutions.      
+By treating LeetCode problems as blocks in a larger, designed structure rather than isolated challenges, you build a robust, enduring skill set.
