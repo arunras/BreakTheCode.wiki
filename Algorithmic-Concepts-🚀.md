@@ -46,8 +46,8 @@ for (int r = 0; r < R; r++) {
 ## 3. Hold-and-Release
 The **Hold-and-Release** pattern is a common technique for Greedy/Heap problems where you have a constraint against using the same element consecutively (like **Task Scheduler** or **Rearrange String k Distance Apart).
 
-**Problems:***        
-[767. Reorganize String](https://leetcode.com/problems/reorganize-string/)
-[621. Task Scheduler](https://leetcode.com/problems/task-scheduler/)
+**Problems:**        
+[767. Reorganize String](https://leetcode.com/problems/reorganize-string/)      
+[621. Task Scheduler](https://leetcode.com/problems/task-scheduler/)       
 [358. Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/)
 
