@@ -10,7 +10,7 @@ The **Sink the Island** concept is a graph traversal technique used to identify 
 ```Java
 grid[i][j] = '0'; # Sinking the land
 ```
-**Applications**
+**Problems:** 
 * [200. Number of Islands](https://leetcode.com/problems/number-of-islands/)
 * [695. Max Area of Island](https://leetcode.com/problems/max-area-of-island/)
 * [463. Island Perimeter](https://leetcode.com/problems/island-perimeter/)
@@ -37,7 +37,7 @@ for (int r = 0; r < R; r++) {
   }
 }
 ```
-**Common Use Cases**     
+**Problems:**     
 * [1020. Number of Enclaves](https://leetcode.com/problems/number-of-enclaves/)
 * [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/)
 * [542. 01 Matrix](https://leetcode.com/problems/01-matrix/)
@@ -47,7 +47,7 @@ for (int r = 0; r < R; r++) {
 The **Hold-and-Release** pattern is a common technique for Greedy/Heap problems where you have a constraint against using the same element consecutively (like **Task Scheduler** or **Rearrange String k Distance Apart).
 
 **Problems:**        
-[767. Reorganize String](https://leetcode.com/problems/reorganize-string/)      
-[621. Task Scheduler](https://leetcode.com/problems/task-scheduler/)       
-[358. Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/)
+* [767. Reorganize String](https://leetcode.com/problems/reorganize-string/)      
+* [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/)       
+* [358. Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/)
 
