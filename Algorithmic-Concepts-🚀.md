@@ -51,3 +51,16 @@ The **Hold-and-Release** pattern is a common technique for Greedy/Heap problems 
 * [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/)       
 * [358. Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/)
 
+## Lazy Deletion
+**Lazy Deletion** (Lazy Removal) pattern improves performance in data structures (like heaps, BSTs, or Hash Tables) by **marking elemenets** as "deleted" using a tombstone or boolean flag rather than immediately removing them. This approach keeps operations efficient (O(log n) or O(1)) by avoiding costly rebalancing or re-hashing during deletion, with a cleanup process run later to permanently remove marked nodes.
+* **Mechanism:** Instead of rearrange nodes in a tree or shifting elements in a hash table, a field (e.g., `isDeleted = true`) is updated.
+* **Use Cases:** Frequently used in priority queue (heaps) for removing arbitrary elements, hash tables with open addressing, and binary search trees where node deletion is expensive.
+* **Advantages:**
+  * **Efficiency:** Deletion become O(1) or O(long n) by avoiding structural updates.
+  * **Simplicity:** Simplifies logic in complex data structures.
+* **Disadvantages:**
+  * **Memory Overhead:** Deleted nodes still occupy space until a total cleanup occurs.
+  * **Search Performance:** If too many tombstones accumulate, search times can degrade. 
+* **Cleanup:** Periodically, a separate process or a threshold check is used to physically rebuild the data structure and eliminate all "tombstones" nodes.        
+**Example - Lazy Heap:**    
+In a priority queue, when an element is removed, it is marked as deleted in a hash map. When querying the top of the heap, if the top element is marked as deleted, it is popped, and the next top element is checked, repeating until a valid element is found.
