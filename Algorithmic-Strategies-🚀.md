@@ -81,3 +81,12 @@ Imagine a search with a shortest path of distance $d$.
 * **Bidirectional BFS:** Each search only goes to a distance of $d/2$. The search space becomes $2 \times b^{d/2}$.
 
 In a graph where each node has 8 neighbors (like our Knight), if the path length is 6, standard BFS might explore $8^6 \approx 262,000$ nodes. Bidirectional BFS only explores $2 \times 8^3 \approx 1,024$ nodes.
+
+## 6. Generative Approach
+A **Generative Approach** in LeetCode refers to techniques that produce all possible valid configurations, solutions, or permutations, commonly used in backtracking, recursion, and subset problems. Common examples include generating permutations, subsets, or valid parentheses combinations using depth-first-search (DFS) to build solution incrementally.      
+**Key Aspects of the Generative Approach**       
+* **Backtracking:** The primary technique for generative problems. It builds candidates for solutions and abandons a candidate ("backtracks") as soon as it determines the candidate cannot lead to a valid solution.
+* **Common Problems:** Often seen in questions like "Generate Parentheses", "Subsets", "Permutations", "Combination Sum", and pathfinding in matrices.
+* **Tree Structures:** Generative problems are often models as trees where each node represents a partial solution, and children nodes represent adding new elements to the solution
+* **Complexity:** These often have high time complexity (e.g., O(2^n) or O(n!) because explore a large search space.
+
