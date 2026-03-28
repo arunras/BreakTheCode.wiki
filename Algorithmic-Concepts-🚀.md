@@ -51,7 +51,7 @@ The **Hold-and-Release** pattern is a common technique for Greedy/Heap problems 
 * [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/)       
 * [358. Rearrange String k Distance Apart](https://leetcode.com/problems/rearrange-string-k-distance-apart/)
 
-## Lazy Deletion
+## 4. Lazy Deletion
 **Lazy Deletion** (Lazy Removal) pattern improves performance in data structures (like heaps, BSTs, or Hash Tables) by **marking elemenets** as "deleted" using a tombstone or boolean flag rather than immediately removing them. This approach keeps operations efficient (O(log n) or O(1)) by avoiding costly rebalancing or re-hashing during deletion, with a cleanup process run later to permanently remove marked nodes.
 * **Mechanism:** Instead of rearrange nodes in a tree or shifting elements in a hash table, a field (e.g., `isDeleted = true`) is updated.
 * **Use Cases:** Frequently used in priority queue (heaps) for removing arbitrary elements, hash tables with open addressing, and binary search trees where node deletion is expensive.
@@ -64,3 +64,10 @@ The **Hold-and-Release** pattern is a common technique for Greedy/Heap problems 
 * **Cleanup:** Periodically, a separate process or a threshold check is used to physically rebuild the data structure and eliminate all "tombstones" nodes.        
 **Example - Lazy Heap:**    
 In a priority queue, when an element is removed, it is marked as deleted in a hash map. When querying the top of the heap, if the top element is marked as deleted, it is popped, and the next top element is checked, repeating until a valid element is found.
+
+## 5. Longest Common Prefix (LCP)
+The **Longest Common Prefix** (LCP) is the longest string that appears at the start of every string in a given set. For example, int the set `["flower", "flow", "flight"]`, the LCP is **"fl"**. If no common prefix exists, such as in `["dog", "racecar", "car"]`, the result is an empty string `""`.
+**Related Concepts**     
+* **Longest Prefix Match (LPM):** Used in IP routing.
+* **LCP Array:** Used in suffix arrays.
+* **Longest Happy Prefix:** Prefixes that are also suffixes.
