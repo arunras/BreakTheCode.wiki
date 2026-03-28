@@ -66,7 +66,8 @@ The **Hold-and-Release** pattern is a common technique for Greedy/Heap problems 
 In a priority queue, when an element is removed, it is marked as deleted in a hash map. When querying the top of the heap, if the top element is marked as deleted, it is popped, and the next top element is checked, repeating until a valid element is found.
 
 ## 5. Longest Common Prefix (LCP)
-The **Longest Common Prefix** (LCP) is the longest string that appears at the start of every string in a given set. For example, int the set `["flower", "flow", "flight"]`, the LCP is **"fl"**. If no common prefix exists, such as in `["dog", "racecar", "car"]`, the result is an empty string `""`.
+The **Longest Common Prefix** (LCP) is the longest string that appears at the start of every string in a given set. For example, int the set `["flower", "flow", "flight"]`, the LCP is **"fl"**. If no common prefix exists, such as in `["dog", "racecar", "car"]`, the result is an empty string `""`.     
+
 **Related Concepts**     
 * **Longest Prefix Match (LPM):** Used in IP routing.
 * **LCP Array:** Used in suffix arrays.
