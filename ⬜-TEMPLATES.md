@@ -21,3 +21,33 @@ for (int i = 0; i < n / 2; i++) {
   nums[i] == nums[n - 1 - i]
 }
 ```
+
+# Direction Movements
+
+* **Approach 1: Absolution Ordering**  
+  * Iterate statically from index `0` to `3`.
+  * Always evaluates neighbors in the exact same order: **Up -> Right -> Down -> Left**.
+
+```Java
+int[] directions = {-1, 0, 1, 0, -1};
+for (int k = 0; k < 4; k++) {
+  int nextR = r + directions[k];
+  int nextC = c + directions[k + 1];
+}
+```
+
+* **Approach 2: Relative Heading-Based Ordering**  
+  * Offset the starting index using and existing `direction` variable.
+  * Evaluate neighbors starting with the **current heading first**, than wraps around.
+ 
+```Java
+int[] directions = {-1, 0, 1, 0, -1};
+for (int k = 0; k < 4; k++) {
+  int newDirection = (direction + k) % 4;
+  int nextR = r + directions[newDirection];
+  int nextC = c + directions[newDirection + 1];
+}
+```
+
+
+
