@@ -12,5 +12,9 @@ long c = (a + b - 1) / b;                  // Option B: Integer math (Faster)
 
 ## 3. Twin/Mirror Indexes
 ```java
-i # (n - 1 - i);
+// i # (n - 1 - i);
+
+for (int i = 0; i < n / 2; i++) {
+  nums[i] == nums[n - 1 - i]
+}
 ```
