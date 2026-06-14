@@ -9,3 +9,8 @@ int mid = left + (right - left) / 2; // Avoid Integer overflow
 long c = (long) Math.ceil((double) a / b); // Option A: Double (Slower)
 long c = (a + b - 1) / b;                  // Option B: Integer math (Faster)
 ```
+
+## 3. Twin/Mirror Indexes
+```java
+i # (n - 1 - i);
+```
