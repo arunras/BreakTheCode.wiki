@@ -10,8 +10,9 @@ long c = (long) Math.ceil((double) a / b); // Option A: Double (Slower)
 long c = (a + b - 1) / b;                  // Option B: Integer math (Faster)
 ```
 
-## 3. Twin/Mirror Indexes
+## 3. Mirror Indexes
 ```java
+// Twin/Mirror Indexes
 // i # (n - 1 - i);
 
 for (int i = 0; i < n / 2; i++) {
