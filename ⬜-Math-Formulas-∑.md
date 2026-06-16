@@ -19,3 +19,8 @@ for (int i = 0; i < n / 2; i++) {
   nums[i] == nums[n - 1 - i]
 }
 ```
+
+```Java
+// Reversing position of string
+k = len - 1 - k;
+```
