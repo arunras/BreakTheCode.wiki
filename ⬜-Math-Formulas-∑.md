@@ -24,3 +24,13 @@ for (int i = 0; i < n / 2; i++) {
 // Reversing position of string
 k = len - 1 - k;
 ```
+
+## 4. Flip Odd/Even
+* XOR :  
+  * `0 ^ 1 = 1`
+  * `1 ^ 1 = 0`
+
+```Java
+// Find the maxLen of odd number
+int maxLen = (onesCount == null) ? 0 : onesCount - ((onesCount % 2) ^ 1);
+```
